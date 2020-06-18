@@ -1,3 +1,5 @@
   * [Home](https://github.com/MeLays/eTTT/wiki)<br>
-  Setup:
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+Setup:
+    * [Tester Setup](https://github.com/MeLays/eTTT/wiki/Tester-Setup)
+    * [BungeeCord](https://github.com/MeLays/eTTT/wiki/Bungeecord)
+    * [BungeeCord](https://github.com/MeLays/eTTT/wiki/Join-Signs)
