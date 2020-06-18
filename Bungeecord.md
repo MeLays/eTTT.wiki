@@ -1,5 +1,7 @@
 # Bungeecord
-Setting up BungeeCord with eTTT is very easy.
+Setting up BungeeCord with eTTT is very easy.<br>
+The globallobby will be the waiting-lobby of your bungeecord Server.<br>
+After bungeecord is enabled you wont have to set a lobbylocation for every arena you create.
 ```
 bungeecord:
    enabled: true # <- Set this to true
