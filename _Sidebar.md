@@ -3,3 +3,4 @@
     * [Tester Setup](https://github.com/MeLays/eTTT/wiki/Tester-Setup)
     * [BungeeCord](https://github.com/MeLays/eTTT/wiki/Bungeecord)
     * [Join Signs](https://github.com/MeLays/eTTT/wiki/Join-Signs)
+    * [Loot](https://github.com/MeLays/eTTT/wiki/Loot)
