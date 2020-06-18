@@ -1,4 +1,5 @@
-  * [Home](https://github.com/MeLays/eTTT/wiki)<br>
+  * [Home](https://github.com/MeLays/eTTT/wiki)
+  * [eTTT vs MTTT](https://github.com/MeLays/eTTT/wiki/eTTT-vs-MTTT)<br>
 **Setup:**
     * [Tester Setup](https://github.com/MeLays/eTTT/wiki/Tester-Setup)
     * [BungeeCord](https://github.com/MeLays/eTTT/wiki/Bungeecord)
